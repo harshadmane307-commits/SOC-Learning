@@ -1,6 +1,5 @@
  Day 01 – Introduction to Log Analysis
 
-**100 Days of SOC Analyst Learning Journey | Cybersecurity | Blue Team**
 
 ##  Overview
 
