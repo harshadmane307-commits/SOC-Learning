@@ -1,6 +1,6 @@
 #  Day 02 – Lab: Simulating and Detecting Windows PowerShell Events
 
-**100 Days of SOC Analyst Learning Journey | Windows Security | Blue Team**
+
 
 ## 📌 Lab Overview
 
